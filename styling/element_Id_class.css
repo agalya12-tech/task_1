@@ -1,0 +1,14 @@
+h1{
+    /* element selector */
+    color:aqua;
+}
+   
+#style1{
+    /* id selector */
+    border: solid black;
+}
+.style2{
+    /* class selector */
+    background-color: yellow;
+    padding: 40px;
+}
