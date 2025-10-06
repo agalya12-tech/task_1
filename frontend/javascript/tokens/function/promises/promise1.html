@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Promise1</title>
+</head>
+<body>
+    <script>
+        document.write("<h1>preparing Upma </h1>");
+
+        function cuttingVegetables() {
+            return new Promise((resolve, reject)=>{
+                 setTimeout(()=>{
+                    document.write("cutting vegetables like onion, beans, tomatoes <br>");
+                    resolve();
+                },3000);
+            })
+        }
+                
+            
+        function roastingrava(){
+            return new Promise((resolve, reject)=>{
+                setTimeout(() => {
+                   document.write("roasting rava until it change color<br>"); 
+                }, 2000);
+            })  
+        }
+
+        function mixing(){
+           return new Promise((resolve, reject)=>{
+            setTimeout(() => {
+                document.write("mixing all the vegetables <br>");
+            document.write("pouring water and boilinng <br>");
+            document.write("adding Rava and stirring <br>");
+            }, 5000);
+        })
+     }
+    
+            
+        //   cuttingVegetables()
+        //   .then(()=>{roastingrava()})
+        //   .then(()=>{mixing()})
+        //   .catch();
+
+        async function preparingUpma(){
+            await cuttingVegetables();
+            await roastingrava();
+            await mixing();
+        }
+        preparingUpma();
+
+    </script>
+</body>
+</html>

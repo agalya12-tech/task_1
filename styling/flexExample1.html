@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Bar Example</title>
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .navbar{
+        background-color: black;
+        box-shadow: rgb(199, 128, 168);
+        
+    }
+    ul{
+        display: flex;
+        justify-content: flex-end;
+        list-style: none;
+        align-items: center;
+        border: 1px solid white ;
+        height: 50px;
+        /* gap:20px; */
+    }
+    li{
+        color: white;
+         padding:  0 30px;
+         /* border: 1px solid white; (This is just for check the needed space(optional)) */
+         cursor: pointer;
+    }
+    #profile{
+        margin-right: auto;
+    }
+    img{
+        height: 40px;
+        width: 40px;
+        align-items: flex-start;
+        box-shadow: color-mix(in rgb(145, 40, 99), color percentage, color percentage);
+    }
+   </style>
+</head>
+<body>
+   <div class="navbar">
+        <ul>
+            <li id="Profile"><img src="meee.png" alt=""></li>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+</body>
+</html>

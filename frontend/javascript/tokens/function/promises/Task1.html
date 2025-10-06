@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        document.write("<h1>preparing Upma </h1>");
+
+        function cuttingVegetables(){
+            setTime(() => {
+                setTimeout(()=>{
+                    document.write("cutting vegetables like onion, beans, tomatoes <br>");
+                },3000);
+            })
+        }
+
+        function roastingrava(){
+            document.write("roasting rava until it change color<br>");
+        }
+
+        function mixing(){
+            document.write("mixing all the vegetables <br>");
+            document.write("pouring water and boilinng <br>");
+            document.write("adding Rava and stirring <br>");
+        }
+          cuttingVegetables();
+          roastingRava();
+          mixing();
+    </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2 Task</title>
+    <Style>
+        form{
+           width: 500px;
+           border: 1px solid black;
+           background:linear-gradient(rgb(188, 205, 77),pink,rgb(103, 200, 200))
+        }
+        input[type="text"],input[type="number"] {
+            background-color:aqua;
+            padding: 2px;
+            border: none;
+            display: inline-block;
+            width: 200px;
+            border-radius: 5px;
+        }
+    </Style>
+</head>
+<body>
+     <form action="#">
+    <fieldset>
+        <legend> Basic Details </legend>   
+        <label for="name">Name:</label>
+        <input type="Text" id="name" placeholder="enter your name" required autofocus autocomplete><br><br>
+
+        <label for="fname">Father Name:</label>
+        <input type="Text" id="fname" placeholder="enter your father name"> <br>  <br>
+
+        <label for="Mname">Mother Name:</label> 
+        <input type="Text" id="Mname" placeholder="enter your Mother  name"> <br><br>
+
+        <label for="Age">Age:</label> 
+        <input type="number" id="age" placeholder="enter your age" min="18" max="45">  <br><br>
+
+        <label for="gender">Gender:</label>
+        <input type="radio" id="gender" name="gender" value="male">Male
+        <input type="radio" id="gender" name="gender" value="female">Female
+        <input type="radio" id="gender" name="gender" value="other">Other <br><br>
+        <label for="profile">PROFILE:</label>
+        <input type="file" id="profile" name="profile" accept="image/*"/>
+       
+    </fieldset>
+
+    <fieldset>
+        <legend>Contact Details</legend>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your Email"><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"><br><br>
+
+       <label for="address">Address : </label>
+        <textarea name="address" id="address" cols="25" rows="5"></textarea>
+    </fieldset> 
+
+    <fieldset>
+        <legend>Choice and preferences</legend>
+        <label for="lang">Language:</label>
+        <input type="checkbox" id="lang" name="lang" value="java">JAVA
+        <input type="checkbox" id="lang" name="lang" value="python">PYTHON 
+        <input type="checkbox" id="lang" name="lang" value="javascript">JAVASCRIPT 
+        <input type="checkbox" id="lang" name="lang" value="C++"disabled >C++ <br><br>
+
+        <label for="food">Favorite Food: </label>
+        <select name="food" id="food" multiple>
+            <option value="">-----select food----</option>
+            <optgroup label="Tiffins" >
+                <option value="Upma">UPMA</option>
+                 <option value="dosa">DOSA</option>
+                  <option value="idle">IDLE</option>
+                   <option value="vada">VADA</option>
+            </optgroup>
+            <optgroup label="Non-Veg">
+                <option value="Biryani">BIRYANI</option>
+                 <option value="egg">EGG</option>
+                  <option value="mutton">MUTTON</option>
+                   <option value="fish">FISH</option>
+            </optgroup>
+
+        </select>
+    </fieldset>
+
+        <!-- <button type="submit">Submit</button>
+        <button type="reset">Reset</button> </form> ( WE CAN USE BOTH INPUT AS WELL AS BUTTON TAG ) -->
+
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body>
+</html>

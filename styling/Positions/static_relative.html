@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Relative</title>
+    <style>
+        div{
+            width:200px;
+            height: 200px;
+            border: 1px solid black;
+            font-size: 40px;
+        }
+        .static{
+            background-color: yellowgreen;
+            position: static;
+            /* top: 30px;
+            right:40px; (for this static it is always fixed it will never move from its position whatever happens) */
+        }
+        .relative1{
+            background-color: red;
+            position: relative;
+            top:30px;
+            left:40px;
+            z-index: 5;
+        }
+        .relative2{
+            background-color: palevioletred;
+            position: relative;
+            left: 70px;
+            bottom: 30px;
+            z-index: 2;
+        }
+        .relative3{
+            background-color: aqua;
+            position: relative;
+            left: 100px;
+            bottom: 60px;
+           z-index: 9;  /*(z-index is used for overlapping one element on the other element by giving the higher values for those indexes) */
+        }
+    </style>
+</head>
+<body>
+    <div class="static">Static</div>
+    <div class="relative1">Relative1</div>
+    <div class="relative2">Relative2</div>
+    <div class="relative3">Relative3</div>
+</body>
+</html>

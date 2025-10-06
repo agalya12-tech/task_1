@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airbnb Clone</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      border-bottom: 1px solid #eee;
+      background: white;
+    }
+    .navbar .logo {
+      color: #FF385C;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .navbar .menu {
+      display: flex;
+      gap: 25px;
+      font-size: 16px;
+    }
+    .navbar .menu a {
+      text-decoration: none;
+      color: black;
+    }
+    .navbar .right {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .search-bar {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      width: 300px;
+    }
+    .search-btn {
+      background: #FF385C;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Section Heading */
+    h2 {
+      margin: 20px 30px;
+    }
+
+    /* Card Container */
+    .card-container {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding: 0 30px 20px 30px;
+    }
+
+    /* Card */
+    .card {
+      flex: 0 0 250px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+      background: white;
+      text-decoration: none;
+      color: black;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 12px;
+    }
+    .card-content h3 {
+      margin: 5px 0;
+      font-size: 18px;
+    }
+    .price {
+      color: #555;
+      font-size: 14px;
+    }
+    .rating {
+      color: goldenrod;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">airbnb</div>
+    <div class="menu">
+      <a href="#">Homes</a>
+      <a href="#">Experiences</a>
+      <a href="#">Services</a>
+    </div>
+    <div class="right">
+      <input type="text" class="search-bar" placeholder="Search destinations">
+      <button class="search-btn">🔍</button>
+      <a href="#">Become a host</a>
+    </div>
+  </div>
+
+  <!-- Section -->
+  <h2>Popular homes in South Goa</h2>
+  <div class="card-container">
+    <a href="majorda.html" class="card">
+      <img src="https://a0.muscache.com/im/pictures/miso/Hosting-12345/original.jpg" alt="Majorda">
+      <div class="card-content">
+        <h3>Guest house in Majorda</h3>
+        <p class="price">₹6,848 for 2 nights</p>
+        <p class="rating">⭐ 4.83</p>
+      </div>
+    </a>
+    <a href="vaneli.html" class="card">
+      <img src="" alt="Vaneli">
+      <img src="" alt="Vaneli">
+      <img src="" alt="Vaneli">
+      <img src="" alt="Vaneli">
+      <div class="card-content">
+        <h3>Flat in Vaneli</h3>
+        <p class="price">₹4,782 for 2 nights</p>
+        <p class="rating">⭐ 4.79</p>
+      </div>
+    </a>
+    <a href="colva.html" class="card">
+      <img src="https://a0.muscache.com/im/pictures/miso/Hosting-2222/original.jpg" alt="

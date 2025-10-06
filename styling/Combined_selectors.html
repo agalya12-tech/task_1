@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combined Selectors</title>
+    <style>
+       /* div p{
+             color: red;              
+(div p) This is called as descendant selector - it will select both direct and indirect child
+        }
+        div>p{
+            color: blue;
+             (div>p) This is called as child selector - it will select only direct child 
+    }*/
+        
+        div{
+            background-color: red;     
+        }
+        div~p{
+            background-color: green; /*(This is general selector)*/
+        }
+        div+p{
+            background-color: green  /* (This is adjacent sibling selector)*/
+        }   
+    </style>
+</head>
+<body>
+    <div>
+        <p>This is a child inside a div</p>
+        <p>This is a child inside a div</p>
+        <span>
+            <p>This is a child inside a span and inside a div</p>
+        </span>
+    </div>
+    <i>This is italic</i>
+    <p>This is paragraph outside div</p>
+    <p>This is paragraph outside div</p>
+    <p>This is paragraph outside div</p>
+</body>
+</html>

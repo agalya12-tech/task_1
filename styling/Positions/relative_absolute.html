@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative and Obsolute</title>
+    <style>
+        .relative{
+            width: 500px;
+            height: 500px;
+            border: 1px solid black;
+            background-color: slateblue;
+            position: relative;  /*(if we dont give this position:relative then absolute will go to the end of the page) */
+        }
+        .absolute{
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            font-size: 40px;
+            background-color: yellowgreen;
+            position: absolute;
+            top:0;
+            right:0;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="relative">
+    <div class="absolute">Absolute</div>
+    </div>
+</body>
+</html>

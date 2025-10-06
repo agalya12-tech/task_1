@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Task1</title>
+    <style>
+        .parent{
+            border: 1px solid black;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column; /* (the default one is row) in flex if we want it be in coloumn we can give coloumn , also coloumn-reverse, row-reverse  for reversing*/
+            justify-content: space-evenly; /* the deafult is flex-start (in this we can use many types justify contents like space-around, space between, space-evenly,start, end and many more)*/
+        }
+        .child{
+            height: 50px;
+            border: 1px solid black;
+            width: 50px;
+        }
+        .one{
+              background-color: red;
+        }
+        .two{
+            background-color: yellowgreen;
+        }
+        .three{
+            background-color: pink;
+        }
+        .four{
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child one">Box1</div>
+        <div class="child two">Box2</div>
+        <div class="child three">Box3</div>
+        <div class="child four">Box4</div>
+    </div>
+</body>
+</html>
